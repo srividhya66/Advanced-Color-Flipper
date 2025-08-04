@@ -1,0 +1,24 @@
+ul#history {
+  list-style: none;
+  padding: 0;
+  margin-top: 30px;
+}
+
+ul#history li {
+  padding: 8px;
+  margin: 5px auto;
+  max-width: 200px;
+  background-color: #eee;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  transition: transform 0.3s ease;
+}
+
+body.dark ul#history li {
+  background-color: #333;
+  color: white;
+}
+
+ul#history li:hover {
+  transform: scale(1.05);
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Advanced Color Flipper</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <ul id="history"></ul>
+
+    <h1>Background Color: <span id="color">#ffffff</span></h1>
+
+    <div class="controls">
+      <label for="mode">Color Mode:</label>
+      <select id="mode">
+        <option value="hex">HEX</option>
+        <option value="rgb">RGB</option>
+        <option value="named">Named</option>
+      </select>
+
+      <button id="btn">Flip Color</button>
+      <button id="copy">Copy</button>
+      <button id="toggle-theme">🌙 Dark Mode</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
